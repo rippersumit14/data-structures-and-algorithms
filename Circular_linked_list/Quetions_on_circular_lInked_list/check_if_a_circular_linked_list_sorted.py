@@ -1,4 +1,3 @@
-from wsgiref.validate import header_re
 
 
 class Node:

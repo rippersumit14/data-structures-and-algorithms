@@ -27,6 +27,9 @@ def count_word_frequency(words):
 print(count_word_frequency(words_list))
 
 
+nums = [1,2,3,3]
+
+
 
 
 
