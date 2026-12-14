@@ -11,7 +11,7 @@ class Stack:
     def is_empty(self):
         return len(self.items) == 0
 
-    #decalring the str method for the
+    #declaring the str method for the
     def __str__(self):
         if self.is_empty():
             return "Stack is empty"
